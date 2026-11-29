@@ -1,0 +1,15 @@
+# Dependencies and generated build output
+node_modules/
+.next/
+out/
+build/
+.vercel/
+
+# Environment files: commit only the documented template
+.env*
+!.env.example
+
+# Runtime uploads and local artifacts
+uploads/
+*.tsbuildinfo
+.DS_Store
